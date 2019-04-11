@@ -3,3 +3,11 @@ Welcome to the chenyi852.github.com wiki!
 Coding Style
 ---
 [Open vSwitch Coding Style](https://docs.openvswitch.org/en/latest/internals/contributing/coding-style/)
+
+github使用
+---
+[github秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
+
+gitlab使用
+---
+[链接其他仓库](https://www.kancloud.cn/thinkphp/github-tips/37884)
