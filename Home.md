@@ -19,3 +19,7 @@ gitlab使用
 tools
 ---
 [pdf comparing](http://www.qtrac.eu/diffpdf.html)
+
+Operating system 
+---
+[fuchsia简介](https://github.com/xuzhongxing/OSDT2018/blob/master/fuchsia-intro.pdf)
