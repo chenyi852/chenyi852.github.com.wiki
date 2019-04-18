@@ -14,7 +14,7 @@ gitlab使用
 
 网络
 ----
-[DPDK交流](http://sysight.com/)
+[DPDK交流](http://sysight.com/) | [virtIO之VHOST工作原理简析](https://www.cnblogs.com/ck1020/p/7204769.html)
 
 tools
 ---
