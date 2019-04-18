@@ -15,7 +15,8 @@ gitlab使用
 网络
 ----
 [DPDK交流](http://sysight.com/) | [virtIO之VHOST工作原理简析](https://www.cnblogs.com/ck1020/p/7204769.html) | [linux 网络虚拟化： network namespace 简介](https://cizixs.com/2017/02/10/network-virtualization-network-namespace/) |
-[虚拟机网卡和linux bridge上tap设备的关系](https://blog.csdn.net/xiakewudi/article/details/76851076)
+[虚拟机网卡和linux bridge上tap设备的关系](https://blog.csdn.net/xiakewudi/article/details/76851076) | 
+[Linux虚拟网络设备之bridge(桥)](https://segmentfault.com/a/1190000009491002)
 
 tools
 ---
