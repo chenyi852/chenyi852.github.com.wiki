@@ -25,3 +25,7 @@ tools
 Operating system 
 ---
 [fuchsia简介](https://github.com/xuzhongxing/OSDT2018/blob/master/fuchsia-intro.pdf)
+
+Latex
+---
+[ubuntu下latex中文环境配置](https://blog.csdn.net/u010801696/article/details/78849913)
