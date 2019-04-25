@@ -1,4 +1,4 @@
-[Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) |* *  [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [latex](#latex)
+[Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [latex](#latex)
 
 Coding Style
 ---
