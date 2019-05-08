@@ -14,7 +14,7 @@ Coding Style
 
 github使用
 ---
-[github秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
+[github秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md) | [如何把 GitHub 用作个人 wiki 知识库？](https://www.zhihu.com/question/27027157)
 
 gitlab使用
 ---
