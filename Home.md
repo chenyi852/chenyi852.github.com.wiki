@@ -42,6 +42,9 @@ Operating system
 ---
 [fuchsia简介](https://github.com/xuzhongxing/OSDT2018/blob/master/fuchsia-intro.pdf)
 
+Security
+---
+[如何使用 GPG 安全傳遞加密信息](https://ky0n.xyz/use-gpg/)
 Latex
 ---
 [ubuntu下latex中文环境配置](https://blog.csdn.net/u010801696/article/details/78849913)
