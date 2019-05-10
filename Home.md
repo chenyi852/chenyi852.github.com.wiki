@@ -1,7 +1,11 @@
- [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [latex](#latex)
+[ubuntu](#ubuntu) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [latex](#latex)
 
 ### 1-linux-package
 [[linux-package-crontab]]
+
+ubuntu
+---
+[ubuntu下将应用程序快捷方式添加到启动器](https://blog.csdn.net/weixin_38437243/article/details/78259475)
 
 ARM assembly
 ---
