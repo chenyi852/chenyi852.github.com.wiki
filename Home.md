@@ -9,7 +9,7 @@ ubuntu
 
 VIM
 ---
-[VIM插件: CTRLP[文件搜索]](http://www.wklken.me/posts/2015/06/07/vim-plugin-ctrlp.html)
+[VIM插件: CTRLP[文件搜索]](http://www.wklken.me/posts/2015/06/07/vim-plugin-ctrlp.html) | [ctrp-funky](https://github.com/tacahiroy/ctrlp-funky) | [ctrlp](https://github.com/ctrlpvim/ctrlp.vim)
 
 ARM assembly
 ---
