@@ -44,7 +44,7 @@ Operating system
 
 Security
 ---
-[如何使用 GPG 安全傳遞加密信息](https://ky0n.xyz/use-gpg/)
+[如何使用 GPG 安全傳遞加密信息](https://ky0n.xyz/use-gpg/)  
 Latex
 ---
-[ubuntu下latex中文环境配置](https://blog.csdn.net/u010801696/article/details/78849913)
+[ubuntu下latex中文环境配置](https://blog.csdn.net/u010801696/article/details/78849913) 
