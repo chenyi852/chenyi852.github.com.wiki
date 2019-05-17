@@ -6,6 +6,7 @@
 ubuntu
 ---
 [ubuntu下将应用程序快捷方式添加到启动器](https://blog.csdn.net/weixin_38437243/article/details/78259475)
+[LINUX 下制作 WINDOWS U盘启动盘](https://withdewhua.space/2019/01/20/create-bootable-windows-usb-in-linux/)
 
 VIM
 ---
