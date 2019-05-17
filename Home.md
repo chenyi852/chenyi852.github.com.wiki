@@ -1,4 +1,4 @@
-[ubuntu](#ubuntu) | [VIM](#vim) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile)
+[ubuntu](#ubuntu) | [VIM](#vim) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile)  
 
 ### 1-linux-package
 [[linux-package-crontab]]
@@ -9,7 +9,8 @@ ubuntu
 
 VIM
 ---
-[VIM插件: CTRLP[文件搜索]](http://www.wklken.me/posts/2015/06/07/vim-plugin-ctrlp.html) | [ctrp-funky](https://github.com/tacahiroy/ctrlp-funky) | [ctrlp](https://github.com/ctrlpvim/ctrlp.vim) | [[vim-hotkey]] | [[vim-syntax]]
+[VIM插件: CTRLP[文件搜索]](http://www.wklken.me/posts/2015/06/07/vim-plugin-ctrlp.html) | [ctrp-funky](https://github.com/tacahiroy/ctrlp-funky) | [ctrlp](https://github.com/ctrlpvim/ctrlp.vim) | [[vim-hotkey]] | [[vim-syntax]]  
+
 ARM assembly
 ---
 [MEMORY INSTRUCTIONS: LOAD AND STORE](https://azeria-labs.com/memory-instructions-load-and-store-part-4/) | 
@@ -53,7 +54,7 @@ Latex
 ---
 [ubuntu下latex中文环境配置](https://blog.csdn.net/u010801696/article/details/78849913) | [latex 句法](latex-syntax)
 
-makefile
----
+### makefile
+
 [makefile--参数传递、条件判断、include （五）](https://blog.csdn.net/huangyimo/article/details/79716069)  
 [从头开始写项目Makefile（六）：参数传递、条件判断、include](https://blog.csdn.net/shallnet/article/details/37657597)  
