@@ -1,4 +1,4 @@
-[ubuntu](#ubuntu) | [VIM](#vim) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [编程语言](#programming) | [latex](#latex)
+[ubuntu](#ubuntu) | [VIM](#vim) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile)
 
 ### 1-linux-package
 [[linux-package-crontab]]
@@ -53,3 +53,7 @@ programming
 Latex
 ---
 [ubuntu下latex中文环境配置](https://blog.csdn.net/u010801696/article/details/78849913) | [latex 句法](latex-syntax)
+
+makefile
+---
+[从头开始写项目Makefile（六）：参数传递、条件判断、include](https://blog.csdn.net/shallnet/article/details/37657597)
