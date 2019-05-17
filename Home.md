@@ -56,4 +56,4 @@ Latex
 
 makefile
 ---
-[从头开始写项目Makefile（六）：参数传递、条件判断、include](https://blog.csdn.net/shallnet/article/details/37657597)
+[从头开始写项目Makefile（六）：参数传递、条件判断、include](https://blog.csdn.net/shallnet/article/details/37657597) | [makefile--参数传递、条件判断、include （五）](https://blog.csdn.net/huangyimo/article/details/79716069)
