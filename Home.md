@@ -65,3 +65,7 @@ Latex
 markdown
 ---
 [typora在windwos上的快捷键](https://blog.csdn.net/mrnoboday/article/details/89931297)  
+
+### windows
+---
+[win10窗口无缘无故失去焦点的解决方法](http://www.xitongzu.com/jc/4745.html)
