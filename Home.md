@@ -4,7 +4,8 @@
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574)
 
 ### Filesystem
-[[fs-discard-option]]
+[[fs-discard-option]] |   
+
 ubuntu
 ---
 [ubuntu下将应用程序快捷方式添加到启动器](https://blog.csdn.net/weixin_38437243/article/details/78259475) | 
