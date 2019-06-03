@@ -1,8 +1,10 @@
-[ubuntu](#ubuntu) | [VIM](#vim) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile)  | [markdown](#markdown)
+[ubuntu](#ubuntu) | [VIM](#vim) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile)  | [markdown](#markdown) | [Filesystem](#Filesystem)
 
 ### 1-linux-package
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574)
 
+### Filesystem
+[[fs-discard-option]]
 ubuntu
 ---
 [ubuntu下将应用程序快捷方式添加到启动器](https://blog.csdn.net/weixin_38437243/article/details/78259475) | 
