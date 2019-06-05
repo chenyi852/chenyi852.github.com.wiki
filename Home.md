@@ -1,4 +1,4 @@
-[ubuntu](#ubuntu) | [VIM](#vim) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile)  | [markdown](#markdown) | [Filesystem](#Filesystem)
+[ubuntu](#ubuntu) | [VIM](#vim) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile) | [gcc](#gcc) | [markdown](#markdown) | [Filesystem](#Filesystem)
 
 ### 1-linux-package
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574)
@@ -64,6 +64,9 @@ Latex
 [makefile--参数传递、条件判断、include （五）](https://blog.csdn.net/huangyimo/article/details/79716069)  
 [从头开始写项目Makefile（六）：参数传递、条件判断、include](https://blog.csdn.net/shallnet/article/details/37657597)  
 [MakeFile中的变量定义](https://blog.csdn.net/wubin1124/article/details/4337794) | [Makefile的字符串处理](http://deanjai.blogspot.com/2008/02/subst-subst-subst-eeeefeet-on-street.html)
+
+### gcc
+[gcc选项](https://www.cnblogs.com/cnland/archive/2013/02/08/2909248.html)
 
 markdown
 ---
