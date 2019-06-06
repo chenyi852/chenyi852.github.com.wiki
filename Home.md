@@ -66,7 +66,7 @@ Latex
 [MakeFile中的变量定义](https://blog.csdn.net/wubin1124/article/details/4337794) | [Makefile的字符串处理](http://deanjai.blogspot.com/2008/02/subst-subst-subst-eeeefeet-on-street.html)
 
 ### gcc
-[gcc选项](https://www.cnblogs.com/cnland/archive/2013/02/08/2909248.html) | [路径搜索选型](https://gcc.gnu.org/onlinedocs/gcc/Directory-Options.html)
+[gcc选项](https://www.cnblogs.com/cnland/archive/2013/02/08/2909248.html) | [路径搜索选项](https://gcc.gnu.org/onlinedocs/gcc/Directory-Options.html)
 
 markdown
 ---
