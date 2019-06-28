@@ -45,8 +45,9 @@ tools
 
 Operating system 
 ---
-[fuchsia简介](https://github.com/xuzhongxing/OSDT2018/blob/master/fuchsia-intro.pdf)
-
+[fuchsia简介](https://github.com/xuzhongxing/OSDT2018/blob/master/fuchsia-intro.pdf)  
+[horizon os IPC](https://news.ycombinator.com/item?id=17534593)
+[3ds IPC](https://www.3dbrew.org/wiki/IPC#Message_Structure)
 Security
 ---
 [如何使用 GPG 安全傳遞加密信息](https://ky0n.xyz/use-gpg/)  
