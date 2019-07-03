@@ -1,10 +1,13 @@
-[ubuntu](#ubuntu) | [VIM](#vim) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile) | [gcc](#gcc) | [markdown](#markdown) | [Filesystem](#Filesystem) | [terminology](#terminology) | [qemu](#qemu)
+[ubuntu](#ubuntu) | [VIM](#vim) | [gcc](#gcc) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile) | [gcc](#gcc) | [markdown](#markdown) | [Filesystem](#Filesystem) | [terminology](#terminology) | [qemu](#qemu)
 
 ### 1-linux-package
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574)
 
 ### Filesystem
 [[fs-discard-option]] |   
+
+### gcc
+[ARM 编译选项](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html)
 
 ubuntu
 ---
@@ -48,6 +51,7 @@ Operating system
 [fuchsia简介](https://github.com/xuzhongxing/OSDT2018/blob/master/fuchsia-intro.pdf)  
 [horizon os IPC](https://news.ycombinator.com/item?id=17534593)
 [3ds IPC](https://www.3dbrew.org/wiki/IPC#Message_Structure)
+
 Security
 ---
 [如何使用 GPG 安全傳遞加密信息](https://ky0n.xyz/use-gpg/)  
@@ -69,8 +73,7 @@ Latex
 ### gcc
 [gcc选项](https://www.cnblogs.com/cnland/archive/2013/02/08/2909248.html) | [路径搜索选项](https://gcc.gnu.org/onlinedocs/gcc/Directory-Options.html)
 
-markdown
----
+### markdown
 [typora在windwos上的快捷键](https://blog.csdn.net/mrnoboday/article/details/89931297)  
 
 ### windows
