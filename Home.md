@@ -6,6 +6,9 @@
 ### Filesystem
 [[fs-discard-option]] |   
 
+### driver
+[bus, device, driver 三者之间的关系](https://blog.csdn.net/Tommy_wxie/article/details/8668185)
+
 ### gcc
 [ARM 编译选项](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html)
 
