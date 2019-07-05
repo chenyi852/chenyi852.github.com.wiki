@@ -11,7 +11,9 @@
 [linux 驱动 device，driver ，bus 关系](https://blog.csdn.net/yzrzxp/article/details/8099750)
 
 ### gcc
-[ARM 编译选项](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html)
+[ARM 编译选项](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html) |
+[function attribute](https://gcc.gnu.org/onlinedocs/gcc-3.3/gcc/Function-Attributes.html#Function%20Attributes)
+[type attribute](https://gcc.gnu.org/onlinedocs/gcc-3.3/gcc/Type-Attributes.html)
 
 ubuntu
 ---
