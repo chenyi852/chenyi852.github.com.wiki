@@ -91,4 +91,5 @@ Latex
 ### qemu
 [make qemu](https://blog.csdn.net/scarecrow_byr/article/details/51494020) | 
 [QEMU WIKI](https://wiki.archlinux.org/index.php/QEMU_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)) | 
-[virtio学习](http://juniorprincewang.github.io/2018/03/01/virtio%E5%AD%A6%E4%B9%A0/)
+[virtio学习](http://juniorprincewang.github.io/2018/03/01/virtio%E5%AD%A6%E4%B9%A0/) |
+[基于virtio-serial的虚拟机和主机数据传输机制](https://blog.csdn.net/yzy1103203312/article/details/81661450)
