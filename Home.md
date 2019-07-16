@@ -6,6 +6,9 @@
 ### Filesystem
 [[fs-discard-option]] |   
 
+### scheduling
+[Linux 调度器 BFS 简介](https://www.ibm.com/developerworks/cn/linux/l-cn-bfs/index.html)
+
 ### driver
 [bus, device, driver 三者之间的关系](https://blog.csdn.net/Tommy_wxie/article/details/8668185) | 
 [linux 驱动 device，driver ，bus 关系](https://blog.csdn.net/yzrzxp/article/details/8099750)
