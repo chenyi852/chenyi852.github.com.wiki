@@ -3,6 +3,9 @@
 ### 1-linux-package
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574)
 
+### Android
+[ueventd](https://blog.csdn.net/freshui/article/details/2132299)
+
 ### Filesystem
 [[fs-discard-option]] |   
 
