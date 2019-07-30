@@ -18,8 +18,9 @@
 
 ### gcc
 [ARM 编译选项](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html) |
-[function attribute](https://gcc.gnu.org/onlinedocs/gcc-3.3/gcc/Function-Attributes.html#Function%20Attributes)
-[type attribute](https://gcc.gnu.org/onlinedocs/gcc-3.3/gcc/Type-Attributes.html)
+[function attribute](https://gcc.gnu.org/onlinedocs/gcc-3.3/gcc/Function-Attributes.html#Function%20Attributes) | 
+[type attribute](https://gcc.gnu.org/onlinedocs/gcc-3.3/gcc/Type-Attributes.html) | 
+[gcc选项](https://www.cnblogs.com/cnland/archive/2013/02/08/2909248.html) | [路径搜索选项](https://gcc.gnu.org/onlinedocs/gcc/Directory-Options.html)
 
 ubuntu
 ---
@@ -82,8 +83,9 @@ Latex
 [从头开始写项目Makefile（六）：参数传递、条件判断、include](https://blog.csdn.net/shallnet/article/details/37657597)  
 [MakeFile中的变量定义](https://blog.csdn.net/wubin1124/article/details/4337794) | [Makefile的字符串处理](http://deanjai.blogspot.com/2008/02/subst-subst-subst-eeeefeet-on-street.html)
 
-### gcc
-[gcc选项](https://www.cnblogs.com/cnland/archive/2013/02/08/2909248.html) | [路径搜索选项](https://gcc.gnu.org/onlinedocs/gcc/Directory-Options.html)
+### linux userspace API
+[Linux应用层的定时器Timer使用详解](https://blog.csdn.net/wwwtovvv/article/details/8601528)
+
 
 ### markdown
 [typora在windwos上的快捷键](https://blog.csdn.net/mrnoboday/article/details/89931297)  
