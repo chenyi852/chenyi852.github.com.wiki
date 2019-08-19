@@ -20,7 +20,7 @@
 [ARM 编译选项](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html) |
 [function attribute](https://gcc.gnu.org/onlinedocs/gcc-3.3/gcc/Function-Attributes.html#Function%20Attributes) | 
 [type attribute](https://gcc.gnu.org/onlinedocs/gcc-3.3/gcc/Type-Attributes.html) | 
-[gcc选项](https://www.cnblogs.com/cnland/archive/2013/02/08/2909248.html) | [路径搜索选项](https://gcc.gnu.org/onlinedocs/gcc/Directory-Options.html)
+[gcc选项](https://www.cnblogs.com/cnland/archive/2013/02/08/2909248.html) | [路径搜索选项](https://gcc.gnu.org/onlinedocs/gcc/Directory-Options.html) | 
 [Link Time Optimization](https://gnu.huihoo.org/gcc/gcc-4.6.0/gccint/LTO.html)
 
 ubuntu
