@@ -6,3 +6,5 @@ cd-ing to ~/.vim/bundle/YouCompleteMe
 install.py  
 ### fixed the issue.
 ```
+
+[Vim自动补全神器：YouCompleteMe](https://blog.csdn.net/freeking101/article/details/78539005)
