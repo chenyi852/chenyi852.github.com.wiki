@@ -7,7 +7,7 @@
 [ueventd](https://blog.csdn.net/freshui/article/details/2132299)
 
 ### Filesystem
-[[fs-discard-option]] |   
+[[fs-discard-option]] |  [300来行代码带你实现一个能跑的最小Linux文件系统](http://news.eeworld.com.cn/mp/ymc/a71974.jspx)
 
 ### scheduling
 [Linux 调度器 BFS 简介](https://www.ibm.com/developerworks/cn/linux/l-cn-bfs/index.html)
