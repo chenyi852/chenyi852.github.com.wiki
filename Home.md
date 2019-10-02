@@ -1,4 +1,4 @@
-[ubuntu](#ubuntu) | [VIM](#vim) | [gcc](#gcc) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system)|[hypervisor](#hypervisor) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile) | [gcc](#gcc) | [markdown](#markdown) | [Filesystem](#Filesystem) | [terminology](#terminology) | [qemu](#qemu) | [python](#python)|
+[ubuntu](#ubuntu) | [VIM](#vim) | [gcc](#gcc) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system)| [hypervisor](#hypervisor) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile) | [gcc](#gcc) | [markdown](#markdown) | [Filesystem](#Filesystem) | [terminology](#terminology) | [qemu](#qemu) | [python](#python)|
 
 ### 1-linux-package
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574) | [dmidecode](https://linux.die.net/man/8/dmidecode)
@@ -67,7 +67,9 @@ Operating system
 [3ds IPC](https://www.3dbrew.org/wiki/IPC#Message_Structure)
 
 ### hypervisor
-[Deconstructing Xen](https://ipads.se.sjtu.edu.cn/_media/publications/nexen-ndss17.pdf)
+[Deconstructing Xen](https://ipads.se.sjtu.edu.cn/_media/publications/nexen-ndss17.pdf) | 
+[Optimizing the Design and Implementation
+of the Linux ARM Hypervisor](https://www.usenix.org/system/files/conference/atc17/atc17-dall.pdf)
 
 Security
 ---
