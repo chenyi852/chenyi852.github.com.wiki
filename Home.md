@@ -1,4 +1,4 @@
-[ubuntu](#ubuntu) | [VIM](#vim) | [gcc](#gcc) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system)|(#hypervisor) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile) | [gcc](#gcc) | [markdown](#markdown) | [Filesystem](#Filesystem) | [terminology](#terminology) | [qemu](#qemu) | [python](#python)|
+[ubuntu](#ubuntu) | [VIM](#vim) | [gcc](#gcc) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system)|[hypervisor](#hypervisor) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile) | [gcc](#gcc) | [markdown](#markdown) | [Filesystem](#Filesystem) | [terminology](#terminology) | [qemu](#qemu) | [python](#python)|
 
 ### 1-linux-package
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574) | [dmidecode](https://linux.die.net/man/8/dmidecode)
