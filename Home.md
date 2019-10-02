@@ -118,3 +118,6 @@ Latex
 
 ### misc
 [编程书籍](https://github.com/sjyuan-cc/programming-books)
+
+### 梯子
+[Ubuntu/Deepin下用Shadowsocks实现翻墙上网](http://dmlcoding.com/15198722438304.html)
