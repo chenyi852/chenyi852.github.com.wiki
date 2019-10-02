@@ -65,7 +65,7 @@ Operating system
 [fuchsia简介](https://github.com/xuzhongxing/OSDT2018/blob/master/fuchsia-intro.pdf)  
 [horizon os IPC](https://news.ycombinator.com/item?id=17534593)
 [3ds IPC](https://www.3dbrew.org/wiki/IPC#Message_Structure) | 
-[[os-paper]]
+[[os-paper]] | [A Software Cache Partitioning System for Hash-Based Caches](https://dl.acm.org/citation.cfm?id=3018113)
 
 ### hypervisor
 [Deconstructing Xen](https://ipads.se.sjtu.edu.cn/_media/publications/nexen-ndss17.pdf) | 
