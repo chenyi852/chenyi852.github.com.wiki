@@ -82,7 +82,8 @@ programming
 
 Latex
 ---
-[ubuntu下latex中文环境配置](https://blog.csdn.net/u010801696/article/details/78849913) | [latex 句法](latex-syntax)
+[ubuntu下latex中文环境配置](https://blog.csdn.net/u010801696/article/details/78849913) | [latex 句法](latex-syntax) |
+[latex 安装](latex-installation)
 
 ### makefile
 
