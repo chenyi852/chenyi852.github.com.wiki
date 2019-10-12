@@ -125,3 +125,6 @@ Latex
 
 ### 梯子
 [Ubuntu/Deepin下用Shadowsocks实现翻墙上网](http://dmlcoding.com/15198722438304.html)
+
+### Tool
+[git 全局钩子](https://www.liaohuqiu.net/cn/posts/git-global-hooks/)
