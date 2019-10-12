@@ -117,6 +117,9 @@ Latex
 #### Email
 [Get only NEW Emails imaplib and python](https://stackoverflow.com/questions/13210737/get-only-new-emails-imaplib-and-python)|[Asyncio imap获取邮件python3](https://codeday.me/bug/20190302/747452.html)
 
+### bash
+[Bash读行不读取前导空格](https://cloud.tencent.com/developer/ask/91789)
+
 ### misc
 [编程书籍](https://github.com/sjyuan-cc/programming-books)
 
