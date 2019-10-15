@@ -9,7 +9,8 @@
 [ueventd](https://blog.csdn.net/freshui/article/details/2132299)
 
 ### Filesystem
-[[fs-discard-option]] |  [300来行代码带你实现一个能跑的最小Linux文件系统](http://news.eeworld.com.cn/mp/ymc/a71974.jspx)
+[[fs-discard-option]] |  [300来行代码带你实现一个能跑的最小Linux文件系统](http://news.eeworld.com.cn/mp/ymc/a71974.jspx) |
+[Linux中通过inotify-tools实现监控文件变化](https://weizhimiao.github.io/2016/10/29/Linux%E4%B8%AD%E9%80%9A%E8%BF%87inotify-tools%E5%AE%9E%E7%8E%B0%E7%9B%91%E6%8E%A7%E6%96%87%E4%BB%B6%E5%8F%98%E5%8C%96/)
 
 ### scheduling
 [Linux 调度器 BFS 简介](https://www.ibm.com/developerworks/cn/linux/l-cn-bfs/index.html)
