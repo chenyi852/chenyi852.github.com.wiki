@@ -19,6 +19,9 @@
 [bus, device, driver 三者之间的关系](https://blog.csdn.net/Tommy_wxie/article/details/8668185) | 
 [linux 驱动 device，driver ，bus 关系](https://blog.csdn.net/yzrzxp/article/details/8099750)
 
+### 维测工具
+[火焰图性能优化](https://www.cnblogs.com/sky-heaven/p/11506580.html)
+
 ### gcc
 [ARM 编译选项](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html) |
 [function attribute](https://gcc.gnu.org/onlinedocs/gcc-3.3/gcc/Function-Attributes.html#Function%20Attributes) | 
