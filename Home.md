@@ -45,7 +45,8 @@ VIM
 ARM assembly
 ---
 [MEMORY INSTRUCTIONS: LOAD AND STORE](https://azeria-labs.com/memory-instructions-load-and-store-part-4/) | 
-[ln_arm_load_store](https://people.cs.clemson.edu/~rlowe/cs2310/notes/ln_arm_load_store.pdf)
+[ln_arm_load_store](https://people.cs.clemson.edu/~rlowe/cs2310/notes/ln_arm_load_store.pdf) | 
+[The ARM scalable vector extension](https://alastairreid.github.io/papers/sve-ieee-micro-2017.pdf)
 
 Coding Style
 ---
