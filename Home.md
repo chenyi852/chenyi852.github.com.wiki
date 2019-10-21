@@ -16,7 +16,8 @@
 [Linux中通过inotify-tools实现监控文件变化](https://weizhimiao.github.io/2016/10/29/Linux%E4%B8%AD%E9%80%9A%E8%BF%87inotify-tools%E5%AE%9E%E7%8E%B0%E7%9B%91%E6%8E%A7%E6%96%87%E4%BB%B6%E5%8F%98%E5%8C%96/)
 
 ### scheduling
-[Linux 调度器 BFS 简介](https://www.ibm.com/developerworks/cn/linux/l-cn-bfs/index.html)
+[Linux 调度器 BFS 简介](https://www.ibm.com/developerworks/cn/linux/l-cn-bfs/index.html) | 
+[UFS: User Friendly Scheduler](https://search.proquest.com/openview/2fb683bfc95ceed66c17ce8d45bc0ed8/1?pq-origsite=gscholar&cbl=136092)
 
 ### driver
 [bus, device, driver 三者之间的关系](https://blog.csdn.net/Tommy_wxie/article/details/8668185) | 
