@@ -5,6 +5,9 @@
 ### 1-linux-package
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574) | [dmidecode](https://linux.die.net/man/8/dmidecode) | [scp断点续传](https://blog.csdn.net/hepeng597/article/details/8960885) |
 
+### linux userspace API
+[Linux应用层的定时器Timer使用详解](https://blog.csdn.net/wwwtovvv/article/details/8601528) |
+[flock](https://dmorgan.info/posts/linux-lock-files/)
 
 ### CPU 相关
 [指令重排序](https://www.jianshu.com/p/c6f190018db1)
@@ -106,9 +109,6 @@ Latex
 [makefile--参数传递、条件判断、include （五）](https://blog.csdn.net/huangyimo/article/details/79716069)  
 [从头开始写项目Makefile（六）：参数传递、条件判断、include](https://blog.csdn.net/shallnet/article/details/37657597)  
 [MakeFile中的变量定义](https://blog.csdn.net/wubin1124/article/details/4337794) | [Makefile的字符串处理](http://deanjai.blogspot.com/2008/02/subst-subst-subst-eeeefeet-on-street.html)
-
-### linux userspace API
-[Linux应用层的定时器Timer使用详解](https://blog.csdn.net/wwwtovvv/article/details/8601528)
 
 
 ### markdown
