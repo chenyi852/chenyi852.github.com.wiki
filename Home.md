@@ -1,10 +1,10 @@
 [ubuntu](#ubuntu) | [VIM](#vim) | [gcc](#gcc) | [ARM assembly](#ARM-assembly) | [Coding Style](#Coding-Style) | [github使用](#github使用) | [gitlab使用](#gitlab使用) | [网络](#网络) | [tools](#tools) | [Operating system](#Operating-system)| [hypervisor](#hypervisor) | [编程语言](#programming) | [latex](#latex) | [makefile](#makefile) | [gcc](#gcc) | [markdown](#markdown) | [Filesystem](#Filesystem) | [terminology](#terminology) | [qemu](#qemu) | [python](#python)|
 ## Linux
 [sky linux blog](https://www.cnblogs.com/sky-heaven/default.html?page=2) | 
-[老张的Linux blog](https://blog.51cto.com/12814931)
+[老张的Linux blog](https://blog.51cto.com/12814931) | [linux kernel](linux-kernel)
 ### 1-linux-package
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574) | [dmidecode](https://linux.die.net/man/8/dmidecode) | [scp断点续传](https://blog.csdn.net/hepeng597/article/details/8960885) |
-[linux kernel](linux-kernel)
+
 
 ### CPU 相关
 [指令重排序](https://www.jianshu.com/p/c6f190018db1)
