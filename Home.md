@@ -59,7 +59,8 @@ ARM assembly
 
 Coding Style
 ---
-[Open vSwitch Coding Style](https://docs.openvswitch.org/en/latest/internals/contributing/coding-style/)
+[Open vSwitch Coding Style](https://docs.openvswitch.org/en/latest/internals/contributing/coding-style/) |
+[Coding Style](coding-style)
 
 github使用
 ---
