@@ -7,7 +7,8 @@
 
 ### linux userspace API
 [Linux应用层的定时器Timer使用详解](https://blog.csdn.net/wwwtovvv/article/details/8601528) |
-[flock](https://dmorgan.info/posts/linux-lock-files/)
+[flock](https://dmorgan.info/posts/linux-lock-files/) | 
+[sigsetjmp用法](https://blog.csdn.net/tujiaw/article/details/7230990) |
 
 ### CPU 相关
 [指令重排序](https://www.jianshu.com/p/c6f190018db1)
