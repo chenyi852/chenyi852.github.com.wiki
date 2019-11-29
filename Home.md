@@ -80,7 +80,8 @@ gitlab使用
 
 tools
 ---
-[pdf comparing](http://www.qtrac.eu/diffpdf.html)
+[pdf comparing](http://www.qtrac.eu/diffpdf.html) |
+[mobaxterm 插件](https://mobaxterm.mobatek.net/plugins.html)
 
 Operating system 
 ---
