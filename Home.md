@@ -139,7 +139,8 @@ Latex
 
 ### bash
 [Bash读行不读取前导空格](https://cloud.tencent.com/developer/ask/91789) | 
-[强大的grep用法详解:grep与正则表达式](https://blog.csdn.net/tenfyguo/article/details/6387786)
+[强大的grep用法详解:grep与正则表达式](https://blog.csdn.net/tenfyguo/article/details/6387786) |
+[如何在Bash中的分隔符上分割字符串？](http://www.tracholar.top/2017/10/20/how-do-i-split-a-string-on-a-delimiter-in-bash/)
 
 ### misc
 [编程书籍](https://github.com/sjyuan-cc/programming-books)
