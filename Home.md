@@ -20,7 +20,9 @@
 
 ### Memory management
 
-[TLSF: a New Dynamic Memory Allocator for Real-Time Systems∗](http://www.gii.upv.es/tlsf/files/ecrts04_tlsf.pdf)
+[TLSF: a New Dynamic Memory Allocator for Real-Time Systems∗](http://www.gii.upv.es/tlsf/files/ecrts04_tlsf.pdf) | 
+[内存分配掩码GFP](https://blog.csdn.net/farmwang/article/details/66975128)
+
 ### Filesystem
 [[fs-discard-option]] |  [300来行代码带你实现一个能跑的最小Linux文件系统](http://news.eeworld.com.cn/mp/ymc/a71974.jspx) |
 [Linux中通过inotify-tools实现监控文件变化](https://weizhimiao.github.io/2016/10/29/Linux%E4%B8%AD%E9%80%9A%E8%BF%87inotify-tools%E5%AE%9E%E7%8E%B0%E7%9B%91%E6%8E%A7%E6%96%87%E4%BB%B6%E5%8F%98%E5%8C%96/)
