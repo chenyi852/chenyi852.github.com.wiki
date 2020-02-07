@@ -102,7 +102,7 @@ Security
 
 programming
 ---
-[编程语言排名](https://www.tiobe.com/tiobe-index/)  | [二维数组与指针的联系与区别](https://blog.csdn.net/a3192048/article/details/80963841) | [C语言二维数组与指针的小结](https://blog.csdn.net/a3192048/article/details/80963841)
+[编程语言排名](https://www.tiobe.com/tiobe-index/)  | [二维数组与指针的联系与区别](https://blog.csdn.net/a3192048/article/details/80963841) | [C语言二维数组与指针的小结](https://blog.csdn.net/a3192048/article/details/80963841) | [C语言教程](https://riptutorial.com/c/topic/213/getting-started-with-c-language)
 
 Latex
 ---
