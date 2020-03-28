@@ -6,6 +6,7 @@
 [IBM core 文件格式](https://www.ibm.com/support/knowledgecenter/en/ssw_aix_72/filesreference/core.html)
 ### 1-linux-package
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574) | [dmidecode](https://linux.die.net/man/8/dmidecode) | [scp断点续传](https://blog.csdn.net/hepeng597/article/details/8960885) |
+[strace的编译](https://blog.csdn.net/lile777/article/details/103611243)
 
 ### linux userspace API
 [Linux应用层的定时器Timer使用详解](https://blog.csdn.net/wwwtovvv/article/details/8601528) |
