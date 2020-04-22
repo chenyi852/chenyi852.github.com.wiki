@@ -3,7 +3,8 @@
 [sky linux blog](https://www.cnblogs.com/sky-heaven/default.html?page=2) | 
 [老张的Linux blog](https://blog.51cto.com/12814931) | [linux kernel](linux-kernel) |
 [Manpages of linux-manual-4.8 in Debian testing](https://manpages.debian.org/testing/linux-manual-4.8/index.html) |
-[IBM core 文件格式](https://www.ibm.com/support/knowledgecenter/en/ssw_aix_72/filesreference/core.html)
+[IBM core 文件格式](https://www.ibm.com/support/knowledgecenter/en/ssw_aix_72/filesreference/core.html) |
+[Gregg - linux  performance ](http://www.brendangregg.com/Slides/LISA2019_Linux_Systems_Performance.pdf)
 ### 1-linux-package
 [[linux-package-crontab]] | [tar分卷压缩与解压缩](https://wangying.sinaapp.com/archives/2574) | [dmidecode](https://linux.die.net/man/8/dmidecode) | [scp断点续传](https://blog.csdn.net/hepeng597/article/details/8960885) |
 [strace的编译](https://blog.csdn.net/lile777/article/details/103611243)
